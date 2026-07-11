@@ -1,0 +1,24 @@
+{
+  "email": {
+    "smtp_server": "smtp.qq.com",
+    "smtp_port": 465,
+    "sender_email": "你的QQ号@qq.com",
+    "sender_name": "AI News Daily",
+    "auth_code": "你的QQ邮箱SMTP授权码（16位）",
+    "recipients": [
+      "recipient1@qq.com",
+      "recipient2@qq.com"
+    ]
+  },
+  "news": {
+    "max_articles": 15,
+    "request_timeout": 15
+  },
+  "ai": {
+    "enabled": true,
+    "provider": "deepseek",
+    "api_key": "你的DeepSeek API Key（sk-xxx）",
+    "api_base": "https://api.deepseek.com",
+    "model": "deepseek-chat"
+  }
+}

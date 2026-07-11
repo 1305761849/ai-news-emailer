@@ -1,0 +1,21 @@
+# 配置文件（包含敏感信息：邮箱授权码、API Key）
+config.json
+
+# 日志文件
+*.log
+
+# 邮件预览
+email_preview.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
